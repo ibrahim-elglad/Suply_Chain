@@ -1,4 +1,3 @@
-%%writefile app.py
 import streamlit as st, pandas as pd
 
 st.set_page_config(page_title="Supply Chain ML", layout="wide")
