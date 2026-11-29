@@ -7,7 +7,7 @@ st.title("Supply Chain: Price Change Model")
 def load(p):
     return pd.read_parquet(p)
 
-price = load("gold_data/price_change_predictions.parquet")
+price = load("price_change_predictions.parquet")
 price["risk"] = pd.qcut(price["p_change"].rank(method="first"), 3,
                         labels=["Low", "Medium", "High"])
 
